@@ -1,0 +1,758 @@
+{
+  "id": "a0ca52b6-5407-414b-a97f-0ae0c9bbdbf2",
+  "version": "2.0",
+  "name": "Rossmann",
+  "url": "https://www.rossmann.pl",
+  "tests": [{
+    "id": "10013109-55b8-431c-ab06-963903b1ea9c",
+    "name": "Test_kategorii",
+    "commands": [{
+      "id": "484b7bbf-a5cb-4779-8585-b124d622ba80",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "46d68461-01c3-4363-b1c6-795ea292a0fb",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1163x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "23612249-c09b-4e2b-8f20-5a2b072b6f92",
+      "comment": "",
+      "command": "click",
+      "target": "css=.SearchInput-module_input--RpEqD",
+      "targets": [
+        ["css=.SearchInput-module_input--RpEqD", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//header[@id='header']/section/section/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dc7925b9-2568-4331-b13c-b32477b02adc",
+      "comment": "",
+      "command": "type",
+      "target": "css=.SearchInput-module_input--RpEqD",
+      "targets": [
+        ["css=.SearchInput-module_input--RpEqD", "css:finder"],
+        ["xpath=//input[@value='Nivea']", "xpath:attributes"],
+        ["xpath=//header[@id='header']/section/section/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Nivea"
+    }, {
+      "id": "ac243b97-f340-44f8-982c-53c8ba393b7b",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "css=.SearchInput-module_input--RpEqD",
+      "targets": [
+        ["css=.SearchInput-module_input--RpEqD", "css:finder"],
+        ["xpath=//input[@value='Nivea']", "xpath:attributes"],
+        ["xpath=//header[@id='header']/section/section/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "488e9453-682b-4880-a71b-1f42441c20c3",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=🚚 DARMOWA DOSTAWA",
+      "targets": [
+        ["linkText=🚚 DARMOWA DOSTAWA", "linkText"],
+        ["css=.CampaignRedirect-module_redirectCampaignLink--XmPEf:nth-child(3)", "css:finder"],
+        ["xpath=//a[contains(text(),'🚚 DARMOWA DOSTAWA')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section/section/div/div/a[3]", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://www.rossmann.pl/darmowa-dostawa')]", "xpath:href"],
+        ["xpath=//a[3]", "xpath:position"],
+        ["xpath=//a[contains(.,'🚚 DARMOWA DOSTAWA')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "05e01dff-f84f-4ffd-bc84-18bd18b6c3a3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_triggerWrapper--mvJUX:nth-child(8) > .styles-module_button--n-zbK",
+      "targets": [
+        ["css=.styles-module_triggerWrapper--mvJUX:nth-child(8) > .styles-module_button--n-zbK", "css:finder"],
+        ["xpath=(//button[@type='button'])[9]", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/main/div/section/div/div/div[2]/div[2]/div[8]/button", "xpath:idRelative"],
+        ["xpath=//div[8]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Dla kogo')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b7692e7d-b6dc-45db-bff9-1df6b9841476",
+      "comment": "",
+      "command": "click",
+      "target": "css=.flex:nth-child(1) > .flex > .flex > .pointer .ui-icon",
+      "targets": [
+        ["css=.flex:nth-child(1) > .flex > .flex > .pointer .ui-icon", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "443c4629-223d-4595-8fc1-f832ae890e88",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_save--8wB38",
+      "targets": [
+        ["css=.styles-module_save--8wB38", "css:finder"],
+        ["xpath=(//button[@type='button'])[22]", "xpath:attributes"],
+        ["xpath=//div[@id='radix-:Rj5jbiid6:']/div/div[2]/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'Zapisz')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "19fdd513-92e1-4929-8761-8d1c20005aef",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(3) .HeaderSection-module_favoritesBtn--AtrEF",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(3) .HeaderSection-module_favoritesBtn--AtrEF", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div/div/div[2]/div[5]/div/section/div/div/div[3]/section/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/section/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8a932b9b-ad3f-4591-9e67-63d39f761e18",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(3) .HeaderSection-module_favoritesBtn--AtrEF",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(3) .HeaderSection-module_favoritesBtn--AtrEF", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div/div/div[2]/div[5]/div/section/div/div/div[3]/section/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[3]/section/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6e612e18-b322-42a0-8847-1ea3c448d7d0",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,74)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "323042ec-6a86-45e2-bdbb-0eefbc20445f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(1) img",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(1) img", "css:finder"],
+        ["xpath=//img[@alt='Nivea Baby Krem Ochronny na każdą pogodę, jasnoniebieska tubka z misiami, 50ml, dla wrażliwej skóry.']", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div/section/div/div/div[2]/div[5]/div/section/div/div/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "037bef1d-1178-4050-b190-6f51631b5928",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.swiper-slide:nth-child(3) > .styles-module_li--3-M4V > a",
+      "targets": [
+        ["css=.swiper-slide:nth-child(3) > .styles-module_li--3-M4V > a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Dziecko')])[2]", "xpath:link"],
+        ["xpath=//nav[@id='product-page-breadcrumbs']/ol/div/div/div[3]/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/Dziecko,13282')]", "xpath:href"],
+        ["xpath=//div[3]/li/a", "xpath:position"]
+      ],
+      "value": "Dziecko"
+    }]
+  }, {
+    "id": "494fdca4-e804-42bf-ab0a-9a7acfbcd3de",
+    "name": "Test_koszyk",
+    "commands": [{
+      "id": "cefa118d-4564-4569-936c-9e39df508251",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2a37e61f-c9f4-4dd1-9956-c06982124e1c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1163x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "df0b93ff-992e-4eca-a40c-14b9c2b7405a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Makijaż i paznokcie",
+      "targets": [
+        ["linkText=Makijaż i paznokcie", "linkText"],
+        ["css=.navWebMenu-module_listElements--HODF2 > li:nth-child(2) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Makijaż i paznokcie')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')]", "xpath:href"],
+        ["xpath=//nav/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Makijaż i paznokcie')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "33b7b8d6-a697-46c7-bd48-372002fd033f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(1) img",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(1) img", "css:finder"],
+        ["xpath=//img[@alt='Maybelline Lash Sensational Sky High mascara, otwarta, różowo-złota tuba z napisem i różową szczoteczką.']", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div[2]/div[4]/div/section/div/div/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5facb99-8fd7-4a24-bde5-070130ecdef7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(1) img",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(1) img", "css:finder"],
+        ["xpath=//img[@alt='Maybelline Lash Sensational Sky High mascara, otwarta, różowo-złota tuba z napisem i różową szczoteczką.']", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div[2]/div[4]/div/section/div/div/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fd188ec1-932a-4042-8ca6-fa498fe530ff",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,244)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "425aff4a-d020-4541-becf-c8c15833d87e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToBasketQuantityMobile--furi9 .styles-module_productQuantityButtonPlus--XR-V0 > .styles-module_productQuantityButtonSmallIcon--H3Zqw > svg",
+      "targets": [
+        ["css=.styles-module_addToBasketQuantityMobile--furi9 .styles-module_productQuantityButtonPlus--XR-V0 > .styles-module_productQuantityButtonSmallIcon--H3Zqw > svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f985b38-0875-4de6-873b-c693bfbcc243",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToBasketQuantityMobile--furi9 .styles-module_productQuantityButtonPlus--XR-V0 > .styles-module_productQuantityButtonSmallIcon--H3Zqw > svg",
+      "targets": [
+        ["css=.styles-module_addToBasketQuantityMobile--furi9 .styles-module_productQuantityButtonPlus--XR-V0 > .styles-module_productQuantityButtonSmallIcon--H3Zqw > svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f6b86afa-b64e-4e10-bb5c-61dcf6010540",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToCartButton--AA70B",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f2724c9b-1ac3-4a59-a6bc-59fe11ad6367",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,726)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "96494656-4cd8-4e40-b7f3-d7affb8b9ea3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-slide:nth-child(1) > .ProductTile-module_tile--yFwR2 img",
+      "targets": [
+        ["css=.swiper-slide:nth-child(1) > .ProductTile-module_tile--yFwR2 img", "css:finder"],
+        ["xpath=//img[@alt=\"Otwarty tusz L'Oréal Volume Million Lashes Panorama w złotej tubie z czarną precyzyjną szczoteczką.\"]", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div/section/section/div/div/div/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//section/div/div/div/div/section/div[2]/div/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f56d3881-3719-4cc3-abab-84f1901af751",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,278)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0816ca7e-851a-459a-bbf6-7bff96ab9050",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6a5c9fe5-4373-48c8-bf08-1486753f7b03",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b58dd92-2d8f-4a3a-92b6-73374147cc24",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7cf61ac6-9b40-407b-a6fb-19126cffd2fe",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,734)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b65cf4e5-1498-4cf3-8a4a-942c01e445c5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-slide:nth-child(4) img",
+      "targets": [
+        ["css=.swiper-slide:nth-child(4) img", "css:finder"],
+        ["xpath=//img[@alt='Złota maskara Variete Lashes Show full volume ultra-length z wzorem maski, obok czarna szczoteczka, na brązowym tle.']", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div/section/section/div/div/div[4]/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//div[4]/div/section/div[2]/div/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef4fc96e-7284-4e2d-890e-66603eac54ff",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,82)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b892c125-f9ac-4878-8b06-86cfe5f4dcb3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "878bbf97-2a28-4ebd-b89b-696abc515c5f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "246e3cb7-6ba6-48f6-9751-39bae3508678",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[6]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a7124fca-39c3-47c2-a2ba-5f19ad52e426",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.StatusBadge-module_badge--XUuwS",
+      "targets": [
+        ["css=.StatusBadge-module_badge--XUuwS", "css:finder"],
+        ["xpath=//header[@id='header']/section/section/div[2]/div[4]/a/div", "xpath:idRelative"],
+        ["xpath=//a/div", "xpath:position"]
+      ],
+      "value": "5"
+    }]
+  }, {
+    "id": "ed7b486a-272a-499f-87c5-c9d2d0b71d14",
+    "name": "Test_darmowa_dostawa",
+    "commands": [{
+      "id": "498e9bf1-ced3-4ec8-868d-2d77b57f4a8e",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3a67d8c7-d5df-46d5-867a-c27feb6ade19",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1163x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cbeec13a-c2b6-4d9e-baad-0d8b11fd9a0a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Perfumy",
+      "targets": [
+        ["linkText=Perfumy", "linkText"],
+        ["css=li:nth-child(6) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Perfumy')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section[2]/div/nav/ul/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/perfumy,13264')]", "xpath:href"],
+        ["xpath=//li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Perfumy')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6cf9d140-8de9-4868-b3d0-02a12dbd93e2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ProductListSort-module_trigger--Gr4jK > span",
+      "targets": [
+        ["css=.ProductListSort-module_trigger--Gr4jK > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div[2]/div[3]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Sortowanie domyślnie')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "07cbf49a-c665-46e1-b637-8fd568beaa65",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ProductListSort-module_dropdownItem--ecNxC:nth-child(3) > span",
+      "targets": [
+        ["css=.ProductListSort-module_dropdownItem--ecNxC:nth-child(3) > span", "css:finder"],
+        ["xpath=//div[@id='radix-:R4teiid6:']/button[3]/span", "xpath:idRelative"],
+        ["xpath=//button[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'cena od najwyższej')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f6d3e24b-291b-432a-b63f-5d476ff12c75",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,435)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f8227baa-360d-4738-a759-0b255c9fcb03",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ProductTile-module_bt--7Rs6T:nth-child(1) img",
+      "targets": [
+        ["css=.ProductTile-module_bt--7Rs6T:nth-child(1) img", "css:finder"],
+        ["xpath=//img[@alt='Zestaw perfum Xerjoff Ceylon: ciemna butelka, otwarta fioletowa szkatułka z logo X, obok brązowe pudełko.']", "xpath:img"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div[2]/div[4]/div/section/div/div/div/section/div[2]/div/a/img", "xpath:idRelative"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fa973547-2c10-4f38-9d2b-ff39d8c667a1",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,272)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f9ff5704-0ec6-4bf0-9c35-c453297c9696",
+      "comment": "",
+      "command": "click",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[5]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[5]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "de99fdf0-4758-401c-bda6-6e911aaa8536",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[5]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[5]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bbb641ff-2c4e-430a-97e0-83a72aeb7158",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.styles-module_addToCartButton--AA70B > span",
+      "targets": [
+        ["css=.styles-module_addToCartButton--AA70B > span", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div[2]/div[2]/div/div[5]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[5]/div[2]/div/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Dodaj do koszyka')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9186b495-f284-4af4-8cb2-43555d78afd6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.NavUserButtons-module_dropBtn--YVmlj > .ui-icon",
+      "targets": [
+        ["css=.NavUserButtons-module_dropBtn--YVmlj > .ui-icon", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "67df127b-36cf-411d-9cae-f77afad312fd",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.styles-module_deliveryText--22mEj > span > b",
+      "targets": [
+        ["css=.styles-module_deliveryText--22mEj > span > b", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div/section/div/div/div[2]/div/div/div[2]/div[2]/div/span/b", "xpath:idRelative"],
+        ["xpath=//div[2]/div/span/b", "xpath:position"],
+        ["xpath=//b[contains(.,'Masz darmową dostawę')]", "xpath:innerText"]
+      ],
+      "value": "Masz darmową dostawę"
+    }]
+  }, {
+    "id": "074abd2f-d280-4c1f-8d0a-a52318e6177f",
+    "name": "Test_kategorie",
+    "commands": [{
+      "id": "1c49daeb-77af-417b-aa6d-e30530cac7db",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c5ab5b14-a068-4400-aa88-b674d5889beb",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1163x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5a49fe8d-abf0-47c2-a47f-491bb968acaa",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Makijaż i paznokcie",
+      "targets": [
+        ["linkText=Makijaż i paznokcie", "linkText"],
+        ["css=.navWebMenu-module_listElements--HODF2 > li:nth-child(2) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Makijaż i paznokcie')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')]", "xpath:href"],
+        ["xpath=//nav/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Makijaż i paznokcie')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab9a78f6-2fcf-4e33-951d-802ee7a206ef",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Makijaż i paznokcie",
+      "targets": [
+        ["linkText=Makijaż i paznokcie", "linkText"],
+        ["css=.navWebMenu-module_listElements--HODF2 > li:nth-child(2) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Makijaż i paznokcie')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section/div/nav/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')]", "xpath:href"],
+        ["xpath=//nav/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Makijaż i paznokcie')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a6ebc04c-d157-44db-be94-350e3ea22b5e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ml-3:nth-child(1) > .Category-module_categoryName--7GSSz .label-large:nth-child(1)",
+      "targets": [
+        ["css=.ml-3:nth-child(1) > .Category-module_categoryName--7GSSz .label-large:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div/div/div/div[2]/div/div[2]/div/div/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Twarz2713')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "144441e9-6bfa-42c7-a28d-c9bfcd62b10f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.pb-1 > .ml-3 .ml-3:nth-child(1) > .Category-module_categoryName--7GSSz .label-large:nth-child(1)",
+      "targets": [
+        ["css=.pb-1 > .ml-3 .ml-3:nth-child(1) > .Category-module_categoryName--7GSSz .label-large:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div/div/div/div[2]/div/div[2]/div/div[2]/div/div/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div/div[2]/div/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Podkłady do twarzy863')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ec99a9a-ba14-4840-9196-e1bd22575fa7",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.swiper-slide:nth-child(3) a",
+      "targets": [
+        ["css=.swiper-slide:nth-child(3) a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Makijaż i paznokcie')])[2]", "xpath:link"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[3]/li/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')])[2]", "xpath:href"],
+        ["xpath=//div[3]/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f338ad5c-9240-4e11-9d34-f8bb6f54054d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.swiper-slide:nth-child(3) a",
+      "targets": [
+        ["css=.swiper-slide:nth-child(3) a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Makijaż i paznokcie')])[2]", "xpath:link"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[3]/li/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')])[2]", "xpath:href"],
+        ["xpath=//div[3]/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a36db38-c18b-4487-af6e-9d59aba5cf6c",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.swiper-slide:nth-child(3) a",
+      "targets": [
+        ["css=.swiper-slide:nth-child(3) a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Makijaż i paznokcie')])[2]", "xpath:link"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[3]/li/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/kategoria/makijaz-i-paznokcie,12000')])[2]", "xpath:href"],
+        ["xpath=//div[3]/li/a", "xpath:position"]
+      ],
+      "value": "Makijaż i paznokcie"
+    }, {
+      "id": "913a5b44-378f-41a9-b096-ddd974176513",
+      "comment": "",
+      "command": "assertText",
+      "target": "linkText=Twarz",
+      "targets": [
+        ["linkText=Twarz", "linkText"],
+        ["css=.swiper-slide:nth-child(4) a", "css:finder"],
+        ["xpath=//a[contains(text(),'Twarz')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[4]/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/makijaz-i-paznokcie/twarz,12003')]", "xpath:href"],
+        ["xpath=//div[4]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Twarz')]", "xpath:innerText"]
+      ],
+      "value": "Twarz"
+    }, {
+      "id": "8e1a6780-449f-4d99-b149-912a298ad2d6",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.styles-module_currentPage--x8ebS",
+      "targets": [
+        ["css=.styles-module_currentPage--x8ebS", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[5]/li/span/span", "xpath:idRelative"],
+        ["xpath=//li/span/span", "xpath:position"]
+      ],
+      "value": "Podkłady do twarzy"
+    }, {
+      "id": "1b9d289e-22ef-4deb-902c-370a71c03f8a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Perfumy",
+      "targets": [
+        ["linkText=Perfumy", "linkText"],
+        ["css=li:nth-child(6) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Perfumy')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section[2]/div/nav/ul/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/perfumy,13264')]", "xpath:href"],
+        ["xpath=//li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Perfumy')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8b6e3a4a-a2ae-4e3d-8ea7-222a86409227",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.styles-module_currentPage--x8ebS",
+      "targets": [
+        ["css=.styles-module_currentPage--x8ebS", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[3]/li/span/span", "xpath:idRelative"],
+        ["xpath=//li/span/span", "xpath:position"]
+      ],
+      "value": "Perfumy"
+    }, {
+      "id": "1be8825d-f72e-450a-94c4-5a9042436265",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Zwierzęta",
+      "targets": [
+        ["linkText=Zwierzęta", "linkText"],
+        ["css=li:nth-child(10) > .NavLayout-module_links--28AuN", "css:finder"],
+        ["xpath=//a[contains(text(),'Zwierzęta')]", "xpath:link"],
+        ["xpath=//div[@id='__next']/section[2]/div/nav/ul/li[10]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/kategoria/zwierzeta,19118')]", "xpath:href"],
+        ["xpath=//li[10]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Zwierzęta')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "80fce319-89d4-4677-aabb-bacce1ecf119",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ml-3:nth-child(2) .label-large",
+      "targets": [
+        ["css=.ml-3:nth-child(2) .label-large", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/section/div/div/div/div/div/div[2]/div/div[2]/div[2]/div/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div[2]/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Koty207')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "39273e66-46bd-4cf3-b7ac-af64d7bdcaab",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.swiper-slide:nth-child(3) a",
+      "targets": [
+        ["css=.swiper-slide:nth-child(3) a", "css:finder"],
+        ["xpath=(//a[contains(text(),'Zwierzęta')])[2]", "xpath:link"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[3]/li/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/kategoria/zwierzeta,19118')])[2]", "xpath:href"],
+        ["xpath=//div[3]/li/a", "xpath:position"]
+      ],
+      "value": "Zwierzęta"
+    }, {
+      "id": "4c20b731-af6c-419e-98ae-57b859cfd658",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.styles-module_currentPage--x8ebS",
+      "targets": [
+        ["css=.styles-module_currentPage--x8ebS", "css:finder"],
+        ["xpath=//div[@id='__next']/main/div[2]/div/section/div/div/nav/ol/div/div/div[4]/li/span/span", "xpath:idRelative"],
+        ["xpath=//li/span/span", "xpath:position"]
+      ],
+      "value": "Koty"
+    }]
+  }],
+  "suites": [{
+    "id": "984ab60c-3052-4a0f-beaf-afb68e16e61e",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://www.rossmann.pl/"],
+  "plugins": []
+}

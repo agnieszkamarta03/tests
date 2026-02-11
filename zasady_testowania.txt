@@ -1,0 +1,29 @@
+1. Testowanie pokazuje obecność błędów
+
+Testowanie oprogramowania zmniejsza liczbę błędów, ale nie gwarantuje ich całkowitego braku. Testowanie może wykazać obecność defektów, lecz nie może udowodnić, że oprogramowanie jest całkowicie pozbawione błędów. Nawet wielokrotne testy nigdy nie zapewnią, że oprogramowanie jest w 100% wolne od usterek. Testowanie może jedynie ograniczyć liczbę błędów, ale nie jest w stanie ich całkowicie usunąć.
+W niektórych sytuacjach wciąż mogą znajdywać się błędy - w pewnych scenariuszach i przypadkach brzegowych.
+
+2. Wyczerpujące testowanie jest niemożliwe
+
+Nie da się przetestować oprogramowania dla każdej możliwej kombinacji przypadków testowych. Testuje się jedynie pewną część przypadków i zakłada, że oprogramowanie będzie działało poprawnie w pozostałych. Przetestowanie wszystkich przypadków wymagałoby ogromnych nakładów czasu, kosztów i wysiłku, co jest niepraktyczne. Ważne jest testowanie obszarów wysokiego ryzyka, przypadków brzegowych.
+
+3. Wczesne testowanie
+
+Testowanie należy rozpocząć jak najwcześniej. Wykrycie defektów we wczesnych fazach cyklu życia oprogramowania jest znacznie mniej kosztowne. 
+
+4. Klasteryzacja defektów
+
+W projekcie często niewielka liczba modułów zawiera większość błędów. Zasada Pareto w testowaniu oprogramowania mówi, że 80% błędów pochodzi z 20% modułów. W związku z tym należy śledzić zagęszczenie defektów i przydzielić więcej testów do obszarów z większym zagęszczeniem
+
+5. Paradoks pestycydu
+
+Powtarzanie tych samych przypadków testowych wielokrotnie nie pozwoli wykryć nowych błędów. Należy aktualizować przypadki testowe, zgodnie ze zmieniającym się kodem i wymaganiom. 
+
+6. Testowanie zależy od kontekstu
+
+Różne typy systemów wymagają różnych rodzajów testów. Nie ma uniwersalnej strategii testowania.
+Na przykład testowanie sklepu internetowego różni się od testowania aplikacji mobilnej na Androida.
+
+7. Błędne przekonanie o braku błędów
+
+Jeśli oprogramowanie jest wolne od błędów, ale nie spełnia wymagań użytkownika, to jest bezużyteczne. Nie wystarczy, aby oprogramowanie było pozbawione usterek – musi ono również spełniać wszystkie wymagania klienta. 
